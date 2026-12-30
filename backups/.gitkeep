@@ -1,0 +1,2 @@
+# Protected local MongoDB backup directory.
+# Backup files are excluded from git via .gitignore.
